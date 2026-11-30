@@ -133,6 +133,26 @@ globalThis.EDEN_STORIES = [
     ]
   },
   {
+    "id": "004",
+    "title": "STORY 004",
+    "path": "images/works/the-story/004/",
+    "pages": [
+      "17.png",
+      "18.png",
+      "19.png",
+      "20.png",
+      "21.png",
+      "22.png",
+      "23.png",
+      "24.png",
+      "25.png",
+      "26.png",
+      "27.png",
+      "28.png",
+      "29.png"
+    ]
+  },
+  {
     "id": "XXX",
     "title": "STORY XXX",
     "path": "images/works/the-story/XXX/",
