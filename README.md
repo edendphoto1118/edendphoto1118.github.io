@@ -22,9 +22,20 @@ This project serves as a showcase for advanced frontend techniques & visual dire
 * **HTML5** (Semantic Structure)
 * **CSS3** (Custom Properties, Matte Silver Color Palette, Advanced Animations)
 * **JavaScript** (ES6+, Logic for Cursor/Modal/Audio)
-* **Zero Dependencies** (Removed all external libraries for pure code integrity)
+* **StPageFlip 2.0.7** (MIT; vendored locally under `scripts/vendor`, no CDN required)
 
 ## Magazine Updates
+
+The magazine bookshelf shows 12 issues per index page, newest first. Selecting an
+issue opens a responsive reader with other issues in a desktop sidebar or mobile
+bottom strip. Page turns use [StPageFlip](https://github.com/Nodlik/StPageFlip),
+with shadows disabled for split-page photographs. The reader supports image and
+video pages, page navigation, a progress slider, zoom, and per-issue progress for
+the current visit. The previous reader remains as a dependency-load fallback.
+
+Incoming `VOL.XX` and `cover.XX` folders normalize to `coverXX` (without a dot).
+The original volume-one folder stays `cover` for existing links. Name collisions
+are skipped without overwriting or merging files.
 
 ### THE STORY
 
