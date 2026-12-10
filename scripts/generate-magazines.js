@@ -17,8 +17,9 @@ const videoExtensions = new Set(['.mp4', '.webm', '.mov', '.m4v']);
 const mediaExtensions = new Set([...imageExtensions, ...videoExtensions]);
 
 function getIncomingVolumeNumber(folderName) {
-  const match = folderName.match(/^vol[\s._-]*(\d+)$/i);
-  return match ? Number(match[1]) : null;
+  const match = folderName.match(/^(?:vol|cover)[\s._-]*(\d+)$/i);
+  const volume = match ? Number(match[1]) : null;
+  return Number.isSafeInteger(volume) && volume > 0 ? volume : null;
 }
 
 function getVolumeNumber(folderName) {

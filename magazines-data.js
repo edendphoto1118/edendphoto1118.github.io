@@ -665,5 +665,88 @@ globalThis.EDEN_MAGAZINES = [
       "47.png"
     ],
     "noShadow": false
+  },
+  {
+    "id": "vol-33",
+    "volume": 33,
+    "title": "ISSUE 33",
+    "path": "images/works/cover33/",
+    "pages": [
+      "17.png",
+      "18.png",
+      "19.png",
+      "20.png",
+      "21.png",
+      "22.png",
+      "23.png",
+      "24.png",
+      "25.png",
+      "26.png",
+      "27.png"
+    ],
+    "noShadow": false
+  },
+  {
+    "id": "vol-34",
+    "volume": 34,
+    "title": "ISSUE 34",
+    "path": "images/works/cover34/",
+    "pages": [
+      "28.png",
+      "29.png",
+      "30.png",
+      "31.png",
+      "32.png",
+      "33.png",
+      "34.png",
+      "35.png"
+    ],
+    "noShadow": false
+  },
+  {
+    "id": "vol-35",
+    "volume": 35,
+    "title": "ISSUE 35",
+    "path": "images/works/cover35/",
+    "pages": [
+      "4.png",
+      "5.png",
+      "6.png",
+      "7.png",
+      "8.png",
+      "9.png",
+      "10.png"
+    ],
+    "noShadow": false
+  },
+  {
+    "id": "vol-36",
+    "volume": 36,
+    "title": "ISSUE 36",
+    "path": "images/works/cover36/",
+    "pages": [
+      "36.png",
+      "37.png",
+      "38.png",
+      "39.png",
+      "40.png",
+      "41.png",
+      "42.png"
+    ],
+    "noShadow": false
+  },
+  {
+    "id": "vol-37",
+    "volume": 37,
+    "title": "ISSUE 37",
+    "path": "images/works/cover37/",
+    "pages": [
+      "24.png",
+      "25.png",
+      "26.png",
+      "27.png",
+      "28.png"
+    ],
+    "noShadow": false
   }
 ];
