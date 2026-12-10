@@ -654,7 +654,6 @@ globalThis.EDEN_MAGAZINES = [
     "title": "ISSUE 32",
     "path": "images/works/cover32/",
     "pages": [
-      "39.png",
       "40.png",
       "41.png",
       "42.png",
