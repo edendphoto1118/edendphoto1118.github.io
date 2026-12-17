@@ -163,14 +163,6 @@ globalThis.EDEN_STORIES = [
       "34.png",
       "35.png"
     ]
-  },
-  {
-    "id": "XXX",
-    "title": "STORY XXX",
-    "path": "images/works/the-story/XXX/",
-    "pages": [
-      "EDENDEEN_MAGAZINE.png"
-    ]
   }
 ];
 globalThis.EDEN_MAGAZINES = [
