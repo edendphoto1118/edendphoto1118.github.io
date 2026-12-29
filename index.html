@@ -704,6 +704,96 @@
         .social-link { width: 100%; }
         footer { text-align: center; padding-bottom: 70px; }
     }
+    html { scroll-padding-top: 74px; }
+    .top-bar { padding: 12px 4%; background:linear-gradient(#090909ed,#090909a1); mix-blend-mode:normal; transition:opacity .4s; }
+    .nav-controls { gap:18px; }
+    .nav-controls a,.exhibit a,#pricing button,.cast-back { color:#f0eae0; font: 500 15px/1.5 'Montserrat',sans-serif; text-decoration:none; background:none; border:0; border-bottom:1px solid #b69e70; padding:10px 0; display:inline-block; cursor:pointer; }
+    .hero-trailer::before { background:linear-gradient(transparent 36%,#060606bd); }
+    .hero-trailer::after { display:none; }
+    .hero-slide { inset:0; width:100%; height:100%; object-position:50% 30%; filter:none; }
+    .hero-slide.active { opacity:.88; }
+    .hero-content { justify-content:flex-end; padding-bottom:14svh; }
+    .hero h1 { font-size:56px; letter-spacing:0; }
+    .exhibit { max-width:1180px; margin:auto; padding:90px 5%; color:#eee9df; }
+    .exhibit h2,#pricing .section-title { font:400 38px/1.3 Cinzel,serif; letter-spacing:0; }
+    .exhibit p,.visit-note { color:#c4bfb7; font-size:16px; line-height:1.9; margin:12px 0 24px; }
+    .diptych { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:6%; margin:40px 0 90px; }
+    .diptych img { width:100%; display:block; height:auto; }
+    .diptych img+img { margin-top:60px; }
+    .night-feature { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:6%; }
+    .night-feature a { margin-right:20px; }
+    #pricing { padding:40px 5%; }
+    #pricing .section-header { margin:0 0 28px; }
+    #pricing .price-note { font-size:14px; color:#c4bfb7; }
+    .night-feature img { max-height:70svh; object-fit:contain; width:100%; }
+    .menu-trigger { background:none; border:0; }
+    .menu-trigger::before { content:''; position:absolute; inset:-12px -6px; }
+    .lightbox-content { max-height:78svh; }
+    #inspire { position:absolute; bottom:3svh; color:#f4e6cb; background:none; border:0; border-bottom:1px solid; font-size:16px; padding:12px; cursor:pointer; }
+    #pricing .pricing-grid { align-items:start; gap:18px; }
+    #pricing .price-card { width:100%; border-radius:6px; cursor:default; }
+    #pricing .card-content { display:block; padding:26px; }
+    #pricing .plan-en { font-size:28px; letter-spacing:0; }
+    #pricing .plan-philosophy { margin:16px 0; }
+    #pricing .spec-list { margin-top:8px; }
+    #pricing summary,.compare summary { cursor:pointer; color:#e3d3b4; padding:12px 0; font-size:15px; }
+    .brief { color:#eee; line-height:1.8; font-size:15px; }
+    .compare { max-width:1200px; margin:24px auto; text-align:left; }
+    .compare-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 16px; }
+    .compare-grid>* { width:100%; background:#101010; border:0; border-bottom:1px solid #333; padding:14px 10px; color:#eee; font-size:15px; line-height:1.6; }
+    .compare-grid small { display:block; color:#cbb891; }
+    #hiddenBooking.open { max-height:none; padding:20px 4% 80px; transition:none; }
+    #hiddenBooking:not(.open) { display:none; }
+    .booking-interface { padding:40px 6%; }
+    #bookingForm :is(input,select,textarea) { font-size:16px; }
+    #bookingForm label { color:#ccc; letter-spacing:0; }
+    #quote { display:block; color:#e4cc99; font-size:18px; margin:20px 0; line-height:1.7; }
+    .essentials-rail,.magazine-rail { touch-action:auto; }
+    .essentials-rail { overflow-y:hidden; }
+    @media (pointer:fine) { .essentials-rail { scroll-snap-type:none; scroll-behavior:auto; } }
+    .exhibit img { max-height:75svh; object-fit:contain; }
+    .hero-content p,.hero h1 { text-shadow:0 1px 10px #111; }
+    .tech-ticker-wrap { position:relative; }
+    .filter-btn,.filter-btn .zh-note, .section-subtitle,.zh-note { letter-spacing:0; }
+    .gallery-sub-section { scroll-margin-top:16px; }
+    .booking-cta-section { padding:30px 0 60px; }
+    #archetype:target { scroll-margin-top:0; }
+    @media(max-width:700px) {
+      .nav-controls { gap:12px; }
+      .nav-controls a { font-size:14px; }
+      .hero h1 { font-size:32px; }
+      .exhibit { padding:54px 6%; }
+      .exhibit h2,#pricing .section-title { font-size:26px; }
+      .diptych { margin:22px 0 48px; gap:4%; }
+      .diptych img+img { margin-top:32px; }
+      .night-feature { display:block; }
+      .night-feature img { margin-bottom:24px; }
+      #pricing .card-content { padding:20px; }
+      .booking-interface { padding:42px 16px 26px; }
+      .compare-grid { gap:0 6px; }
+      .compare-grid>* { font-size:14px; padding:10px 6px; }
+      .masterpiece-gallery .section-header { margin-bottom:20px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto} .hero-slide { transition:none; transform:none; } }
+  </style>
+  <style>
+    .hero { height:100svh; }
+    .hero-slide { filter:saturate(.88); }
+    .hero-content { transition-duration:1s; }
+    @media(max-width:700px) { .night-feature img { max-height:53svh; margin:0 auto 22px; } }
+    .hero-content p { margin:18px 0 0; font-size:15px; color:#eee9df; letter-spacing:0; }
+    #pricing .plan-id { color:#c8af79; letter-spacing:0; font-size:15px; }
+    #pricing .zh-note, #archetype .zh-note { letter-spacing:0; color:#bbb6ae; font-size:14px; }
+    #archetype { display:none; scroll-margin-top:64px; padding-block:48px; }
+    #archetype:target { display:block; }
+    #archetype .selection-copy h3 { font-size:24px; line-height:1.5; letter-spacing:0; }
+    #archetype .selection-instagram { animation:none; border-color:#978460; }
+    .casting-link { display:inline-block; margin-top:28px; padding:14px; color:#ddd3bc; font-size:15px; border-bottom:1px solid #978460; }
+    @media(max-width:700px) {
+      #archetype .section-title { font-size:28px; letter-spacing:0; }
+      #archetype .selection-panel { padding:18px 12px; }
+      #archetype .selection-grid { gap:12px; }
+    }
   </style>
 </head>
 <body oncontextmenu="return false">
@@ -722,24 +812,25 @@
   <div class="top-bar">
       <a href="#" class="nav-logo" onclick="toggleMenu(); return false;">EDEN</a>
       <div class="nav-controls">
+          <a href="#pricing" onclick="if(document.body.classList.contains('menu-open')) toggleMenu()">方案與報價</a>
           <button class="audio-btn" id="topAudioBtn" onclick="toggleAudio()">
               SOUND
               <div class="sound-wave paused" id="soundWave">
                   <div class="bar"></div><div class="bar"></div><div class="bar"></div>
               </div>
           </button>
-          <div class="menu-trigger" id="menuBtn" onclick="toggleMenu()">
+          <button type="button" aria-label="導覽選單" aria-expanded="false" class="menu-trigger" id="menuBtn" onclick="toggleMenu()">
               <div class="menu-line"></div>
               <div class="menu-line"></div>
-          </div>
+          </button>
       </div>
   </div>
 
   <div class="menu-overlay" id="menuOverlay">
       <div class="menu-items">
           <a href="#work" class="menu-link" onclick="toggleMenu()">WORKS<span class="zh-note">影像篇章</span></a>
-          <a href="#archetype" class="menu-link" onclick="toggleMenu()">ARCHETYPE<span class="zh-note">氣質原型</span></a>
-          <a href="#pricing" class="menu-link" onclick="toggleMenu()">VISUALS<span class="zh-note">影像委託</span></a>
+          <a href="#pricing" class="menu-link" onclick="toggleMenu()">SESSIONS<span class="zh-note">拍攝方案</span></a>
+          <a href="#archetype" class="menu-link" onclick="toggleMenu()">CASTING<span class="zh-note">互惠模特招募</span></a>
           <a href="#contact" class="menu-link" onclick="toggleMenu()">ABOUT EDEN<span class="zh-note">關於 EDEN</span></a>
           <a href="https://eden-room.vercel.app/" target="_blank" rel="noopener" class="menu-link" onclick="toggleMenu()">EDEN ROOM<span class="zh-note">EDEN 創意空間</span></a>
       </div>
@@ -749,10 +840,98 @@
     <div class="hero-trailer" id="heroTrailer" aria-hidden="true"></div>
     <div class="hero-content">
       <h1><span class="title-word">EDEN</span><span class="vertical-separator"></span><span class="title-word">DEEN</span></h1>
+      <p>這一刻，只屬於你。</p>
     </div>
     <div class="scroll-indicator"><div class="scroll-line"></div></div>
   </section>
 
+  <section class="exhibit">
+    <h2>Selected Works</h2>
+    <p>在光裡，留下最像你的樣子。</p>
+    <div class="diptych"><img alt="自然光人像選輯" width="800" height="1000"><img alt="人像攝影選輯" width="800" height="1000"></div>
+    <div class="night-feature">
+      <img alt="夜行系列・城市夜拍" width="800" height="1000">
+      <div><h2>Night Issue</h2><p>入夜後，讓街燈為你打光。</p><a href="#gallery-night">探索夜行作品</a><a href="#night-plan">夜拍方案與報價</a></div>
+    </div>
+    <!-- Future virtual exhibition portal -->
+  </section>
+  <section class="pricing-section" id="pricing">
+    <div class="section-header">
+      <h2 class="section-title metallic-silver">SESSIONS</h2>
+      <span class="section-subtitle"><span class="zh-note">方案與報價</span></span>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card dynamic-bg-card" data-bg-source="essentials">
+        <div class="card-bg" aria-hidden="true"></div>
+        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
+        <div class="card-content">
+            <div><span class="plan-id">NO. 0</span><div class="plan-title-block"><span class="plan-en">ESSENTIALS</span><span class="plan-zh">人像選輯</span></div><p class="plan-philosophy"><span class="plan-line">Your first image, kept with clarity.<span class="zh-note">為第一次留下影像的人準備，以乾淨構圖與自然光感，留住當下最像你的樣子。</span></span></p></div>
+            <div>
+                <div class="spec-list" data-plan-specs="Essentials"></div>
+                <div class="plan-footer" style="margin-top:20px;"><span class="price-amount"></span><span class="price-note">已含棚費；妝髮可加購</span></div>
+            </div>
+        </div>
+      </div>
+      <div class="price-card featured dynamic-bg-card" id="night-plan" data-bg-source="night-issue">
+        <div class="card-bg" aria-hidden="true"></div>
+        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
+        <div class="card-content">
+            <div><span class="plan-id">NO. I / SIGNATURE · 招牌夜拍</span><div class="plan-title-block"><span class="plan-en">NIGHT ISSUE</span><span class="plan-zh">夜行</span></div><p class="plan-philosophy"><span class="plan-line">The city after dark, shaped into your scene.<span class="zh-note">在城市入夜之後拍攝，讓街燈、車流、陰影與閃光，成為一段有情緒的影像敘事。</span></span></p></div>
+            <div>
+                <div class="spec-list" data-plan-specs="NightIssue"></div>
+                <div class="plan-footer" style="margin-top:20px;"><span class="price-amount"></span><span class="price-note">妝髮自備；如使用攝影棚，棚費另計</span></div>
+            </div>
+        </div>
+      </div>
+      <div class="price-card dynamic-bg-card" data-bg-source="cover">
+        <div class="card-bg" aria-hidden="true"></div>
+        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
+        <div class="card-content">
+            <div><span class="plan-id">NO. II</span><div class="plan-title-block"><span class="plan-en">THE COVER</span><span class="plan-zh">封面誌</span></div><p class="plan-philosophy"><span class="plan-line">A composed cover image, designed to stay with you.<span class="zh-note">從拍攝、引導到版面編排，完成一張能成為個人企劃與作品集主視覺的封面影像。</span></span></p></div>
+            <div><div class="spec-list" data-plan-specs="Cover"></div><div class="plan-footer" style="margin-top:20px;"><span class="price-amount"></span><span class="price-note">含封面精修、排版與輸出；棚費另計</span></div></div>
+        </div>
+      </div>
+      <div class="price-card dynamic-bg-card" data-bg-source="story">
+        <div class="card-bg" aria-hidden="true"></div>
+        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
+        <div class="card-content">
+            <div><span class="plan-id">NO. III / FINE ART · 旗艦創作</span><div class="plan-title-block"><span class="plan-en">THE STORY</span><span class="plan-zh">敘事企劃</span></div><p class="plan-philosophy"><span class="plan-line">Your story, made into a poster.<span class="zh-note">讓一組影像有了主題，將你的故事收進一張電影感海報。</span></span></p></div>
+            <div><div class="spec-list" data-plan-specs="Story"></div><div class="plan-footer" style="margin-top:20px;"><span class="price-amount"></span><span class="price-note">含海報精修、排版與輸出；棚費另計</span></div></div>
+        </div>
+      </div>
+    </div>
+    <details class="compare"><summary>並排比較兩個方案</summary><div class="compare-grid"></div></details>
+  </section>
+  <section class="booking-cta-section">
+      <button class="ritual-btn" onclick="toggleBookingSection()">
+          <div class="btn-glow"></div><div class="btn-bg"></div>
+          <div class="btn-content"><span class="btn-en">PLAN YOUR SESSION</span><span class="btn-zh">詢問拍攝</span></div>
+      </button>
+  </section>
+
+  <div id="hiddenBooking" class="hidden-booking-container">
+      <div class="booking-interface">
+          <div class="booking-terms"><h3 class="terms-title metallic-gold">BOOKING REQUEST<span class="zh-note">拍攝詢問 · 送出不代表完成訂位</span></h3></div>
+          <div class="custom-booking-form">
+              <form action="https://formspree.io/f/xgovddwr" method="POST" id="bookingForm">
+                <div class="form-group"><label for="planSelect">PLAN<span class="zh-note">委託形式</span></label><select name="plan" id="planSelect" onchange="updatePlanDetails()"><option value="" selected>還沒決定，想先討論</option><option value="Essentials">ESSENTIALS / 人像選輯</option><option value="NightIssue">NIGHT ISSUE / 夜行</option><option value="Cover">THE COVER / 封面誌</option><option value="Story">THE STORY / 敘事企劃</option></select></div>
+                <div class="form-group"><label for="styling">妝髮服務</label><select name="styling" id="styling"><option value="">不加購</option><option value="妝髮加購">加購妝髮 NT$1,500</option></select></div>
+                <output id="quote" aria-live="polite"></output>
+                <div id="referenceRow" class="form-group" hidden>
+                  <label for="reference">參考作品（可清除）</label>
+                  <input name="reference" id="reference">
+                </div>
+                <div class="form-group"><label for="visitDate">偏好日期（選填）</label><input id="visitDate" type="date" name="date"></div>
+                <div class="form-group"><label for="visitor">稱呼</label><input id="visitor" name="name" autocomplete="name" required></div>
+                <div class="form-group"><label for="mail">Email 或 Instagram 至少填一項</label><input id="mail" type="email" name="email" autocomplete="email" placeholder="Email"></div>
+                <div class="form-group"><label for="ig">Instagram</label><input id="ig" name="instagram" placeholder="@帳號"></div>
+                <div class="form-group"><label>VISION<span class="zh-note">想被留下的樣子</span></label><textarea name="message" rows="3" placeholder="TELL ME ABOUT YOUR VISION... / 描述你想被看見的形象、用途或氛圍"></textarea></div>
+                <div class="portfolio-consent"><label><input type="checkbox" name="portfolio_publication_consent" value="我同意公開於 EDEN 官方網站、作品集與 Instagram"><span>我同意 EDEN 選用本次拍攝成品，公開展示於官方網站、作品集與 Instagram。<span class="zh-note">此項為選填；若勾選後想指定照片不上架、匿名呈現或撤下，可直接聯繫 EDEN。</span></span></label></div>
+                <button type="submit" class="submit-btn">SEND INQUIRY<span class="zh-note">寄送詢問</span></button>
+              </form>
+          </div>
+      </div>
+  </div>
   <section class="masterpiece-gallery" id="work">
     <div class="section-header">
       <h2 class="section-title metallic-silver">Visual Anthology</h2>
@@ -789,21 +968,20 @@
         <div id="container-story"></div>
     </div>
   </section>
-  
   <section class="tool-section" id="archetype">
       <div class="section-header">
-          <h2 class="section-title metallic-gold">THE EDEN SELECTION</h2>
-          <span class="section-subtitle">互惠影像邀請</span>
+          <h2 class="section-title metallic-gold">EDEN CASTING</h2>
+          <span class="section-subtitle">互惠模特招募</span>
       </div>
       <div class="archetype-intro">
-          <p class="archetype-text">想留下新形象、建立作品集，或嘗試 EDEN 風格拍攝，可以從這裡開始。</p>
+          <p class="archetype-text">從街燈下的夜拍，到有角色的電影海報。第一次面對鏡頭，或已有作品集，都歡迎你來提案。</p>
       </div>
       <div class="selection-panel">
           <div class="selection-grid">
               <div class="selection-copy">
                   <span class="selection-kicker">開放登記</span>
-                  <h3>想成為 EDEN 的拍攝對象？</h3>
-                  <p>留下帳號與想拍的方向，讓我們一起創作。合適的企劃將透過 IG 私訊邀請。</p>
+                  <h3>你想試試哪一面的自己？</h3>
+                  <p>讓我從公開近照或作品認識你。若適合近期企劃，我會透過 IG 私訊，和你討論造型與拍攝想法。</p>
               </div>
               <form class="selection-form" action="https://formspree.io/f/xgovddwr" method="POST">
                   <div class="selection-field selection-instagram">
@@ -811,12 +989,13 @@
                       <input id="selection-instagram" type="text" name="instagram" required placeholder="@your_id" autocapitalize="none" spellcheck="false">
                   </div>
                   <div class="selection-field">
-                      <label>你最想嘗試哪種影像？</label>
-                      <select name="shoot_direction" required>
+                      <label for="casting-direction">你最想嘗試哪種風格？</label>
+                      <select id="casting-direction" name="shoot_direction" required>
                           <option value="" disabled selected>選擇一種方向</option>
-                          <option>新的個人形象照</option>
-                          <option>作品集 / 模特兒卡</option>
-                          <option>雜誌感拍攝</option>
+                          <option>自然光人像</option>
+                          <option>城市夜拍</option>
+                          <option>時尚雜誌封面</option>
+                          <option>電影角色與敘事</option>
                           <option>想交給 EDEN 發揮</option>
                           <option value="__other__">其他</option>
                       </select>
@@ -825,8 +1004,8 @@
                       </div>
                   </div>
                   <div class="selection-field">
-                      <label for="selection-message">給EDEN的話</label>
-                      <textarea id="selection-message" name="message" required placeholder="想拍的畫面，或任何想對我說的話..."></textarea>
+                      <label for="selection-message">給 EDEN 的話（選填）</label>
+                      <textarea id="selection-message" name="message" placeholder="想挑戰的角色、擅長的表演，或喜歡的作品期數"></textarea>
                   </div>
                   <div class="portfolio-consent">
                       <label><input type="checkbox" name="portfolio_publication_consent" value="我同意公開於 EDEN 官方網站、作品集與 Instagram" required><span>我同意 EDEN 選用本次互惠拍攝的成品，公開展示於官方網站、作品集與 Instagram。<span class="zh-note">若希望指定照片不上架、匿名呈現或日後撤下，可直接聯繫 EDEN。</span></span></label>
@@ -836,87 +1015,14 @@
               </form>
           </div>
       </div>
+      <a class="cast-back" href="#work">返回作品迴廊</a>
   </section>
-  
-  <section class="pricing-section" id="pricing">
-    <div class="section-header">
-      <h2 class="section-title metallic-silver">EDEN VISUALS</h2>
-      <span class="section-subtitle">Plan Overview<span class="zh-note">委託形式</span></span>
-    </div>
-    <div class="pricing-grid">
-      <div class="price-card dynamic-bg-card" data-bg-source="essentials" onclick="openBookingWithPlan('Essentials')">
-        <div class="card-bg" aria-hidden="true"></div>
-        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
-        <div class="card-content">
-            <div><span class="plan-id">NO. 0</span><div class="plan-title-block"><span class="plan-en">ESSENTIALS</span><span class="plan-zh">人像選輯</span></div><p class="plan-philosophy"><span class="plan-line">Your first image, kept with clarity.<span class="zh-note">為第一次留下影像的人準備，以乾淨構圖與自然光感，留住當下最像你的樣子。</span></span></p></div>
-            <div>
-                <div class="spec-list" data-plan-specs="Essentials"></div>
-                <div class="plan-footer" style="margin-top:20px;"><span class="price-amount">XXXX</span><span class="price-note">已含棚費；妝髮可加購</span></div>
-            </div>
-        </div>
-      </div>
-      <div class="price-card featured dynamic-bg-card" data-bg-source="night-issue" onclick="openBookingWithPlan('NightIssue')">
-        <div class="card-bg" aria-hidden="true"></div>
-        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
-        <div class="card-content">
-            <div><span class="plan-id">NO. I / EDEN RECOMMENDS</span><div class="plan-title-block"><span class="plan-en">NIGHT ISSUE</span><span class="plan-zh">夜行</span></div><p class="plan-philosophy"><span class="plan-line">The city after dark, shaped into your scene.<span class="zh-note">在城市入夜之後拍攝，讓街燈、車流、陰影與閃光，成為一段有情緒的影像敘事。</span></span></p></div>
-            <div>
-                <div class="spec-list" data-plan-specs="NightIssue"></div>
-                <div class="plan-footer" style="margin-top:20px;"><span class="price-amount">XXXX</span><span class="price-note">妝髮自備；如使用攝影棚，棚費另計</span></div>
-            </div>
-        </div>
-      </div>
-      <div class="price-card dynamic-bg-card" data-bg-source="cover" onclick="openBookingWithPlan('Cover')">
-        <div class="card-bg" aria-hidden="true"></div>
-        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
-        <div class="card-content">
-            <div><span class="plan-id">NO. II</span><div class="plan-title-block"><span class="plan-en">THE COVER</span><span class="plan-zh">封面誌</span></div><p class="plan-philosophy"><span class="plan-line">A composed cover image, designed to stay with you.<span class="zh-note">從拍攝、引導到版面編排，完成一張能成為個人企劃與作品集主視覺的封面影像。</span></span></p></div>
-            <div><div class="spec-list" data-plan-specs="Cover"></div><div class="plan-footer" style="margin-top:20px;"><span class="price-amount">XXXX</span><span class="price-note">含封面精修、排版與輸出；棚費另計</span></div></div>
-        </div>
-      </div>
-      <div class="price-card dynamic-bg-card" data-bg-source="story" onclick="openBookingWithPlan('Story')">
-        <div class="card-bg" aria-hidden="true"></div>
-        <span class="border-line border-top"></span><span class="border-line border-right"></span><span class="border-line border-bottom"></span><span class="border-line border-left"></span>
-        <div class="card-content">
-            <div><span class="plan-id">NO. III</span><div class="plan-title-block"><span class="plan-en">THE STORY</span><span class="plan-zh">敘事企劃</span></div><p class="plan-philosophy"><span class="plan-line">Your story, made into a poster.<span class="zh-note">讓一組影像有了主題，將你的故事收進一張電影感海報。</span></span></p></div>
-            <div><div class="spec-list" data-plan-specs="Story"></div><div class="plan-footer" style="margin-top:20px;"><span class="price-amount">XXXX</span><span class="price-note">含海報精修、排版與輸出；棚費另計</span></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  
-
-  <section class="booking-cta-section">
-      <button class="ritual-btn" onclick="toggleBookingSection()">
-          <div class="btn-glow"></div><div class="btn-bg"></div>
-          <div class="btn-content"><span class="btn-en">SECURE YOUR SESSION</span><span class="btn-zh">立即預約</span></div>
-      </button>
-  </section>
-
-  <div id="hiddenBooking" class="hidden-booking-container">
-      <div class="booking-interface">
-          <div class="booking-terms"><h3 class="terms-title metallic-gold">BOOKING REQUEST<span class="zh-note">委託邀約</span></h3></div>
-          <div class="custom-booking-form">
-              <form action="https://formspree.io/f/xgovddwr" method="POST" id="bookingForm">
-                <div class="form-group"><label>NAME<span class="zh-note">你的名字</span></label><input type="text" name="name" required placeholder="YOUR NAME / 請留下名字"></div>
-                <div class="form-group"><label>CONTACT EMAIL</label><input type="email" name="email" required placeholder="EMAIL ADDRESS"></div>
-                <div class="form-group"><label>INSTAGRAM ID<span style="display:block; margin-top:5px; color:#BF953F; font-size:0.72rem; letter-spacing:0.08em;">* Please use a public account. Scheduling will be confirmed by Instagram DM.<span class="zh-note">請使用公開帳號，拍攝時程將以 Instagram 私訊確認。</span></span></label><input type="text" name="instagram" required placeholder="@YOUR_ID"></div>
-                <div class="form-group"><label>PLAN<span class="zh-note">委託形式</span></label><select name="plan" id="planSelect" onchange="updatePlanDetails()"><option value="" disabled selected>SELECT A PLAN... / 選擇一種影像形式</option><option value="Essentials">ESSENTIALS / 人像選輯</option><option value="NightIssue">NIGHT ISSUE / 夜行</option><option value="Cover">THE COVER / 封面誌</option><option value="Story">THE STORY / 敘事企劃</option></select></div>
-                <div id="plan-details-box" style="display:none; background: rgba(191,149,63, 0.05); padding:20px; border:1px solid rgba(191,149,63,0.2); margin-bottom:30px;">
-                </div>
-                <div class="form-group"><label>DATE<span class="zh-note">偏好的日期</span></label><input type="date" name="date" required></div>
-                <div class="form-group"><label>VISION<span class="zh-note">想被留下的樣子</span></label><textarea name="message" rows="3" placeholder="TELL ME ABOUT YOUR VISION... / 描述你想被看見的形象、用途或氛圍"></textarea></div>
-                <div class="portfolio-consent"><label><input type="checkbox" name="portfolio_publication_consent" value="我同意公開於 EDEN 官方網站、作品集與 Instagram"><span>我同意 EDEN 選用本次拍攝成品，公開展示於官方網站、作品集與 Instagram。<span class="zh-note">此項為選填；若勾選後想指定照片不上架、匿名呈現或撤下，可直接聯繫 EDEN。</span></span></label></div>
-                <button type="submit" class="submit-btn">BEGIN YOUR COMMISSION<span class="zh-note">開啟影像委託</span></button>
-              </form>
-          </div>
-      </div>
-  </div>
 
   <section class="background" id="about">
     <div class="about-minimal-container">
         <h2 class="about-slogan-main metallic-gold">YOU ARE WORTH CAPTURING</h2>
         <span class="about-slogan-sub"><span class="zh-note">你，值得紀錄</span></span>
+        <a class="casting-link" href="#archetype">EDEN CASTING　互惠模特招募</a>
     </div>
   </section>
 
@@ -937,7 +1043,7 @@
 
   <footer><p>&copy; 2025 EDEN | DEEN. All Rights Reserved. <span class="zh-note">EDEN 製作</span></p></footer>
 
-  <div id="lightbox" class="lightbox" onclick="closeLightbox()"><div class="close-btn"></div><img class="lightbox-content" id="lightbox-img"></div>
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()"><div class="close-btn"></div><img class="lightbox-content" id="lightbox-img" alt="作品大圖"><button id="inspire" type="button">我也想拍這種風格 →</button></div>
   <div id="essentialsArchive" class="essentials-archive" aria-hidden="true"></div>
 
   <script src="magazines-data.js"></script>
@@ -947,7 +1053,7 @@
   <script>
     if (history.scrollRestoration) { history.scrollRestoration = 'manual'; }
     window.addEventListener('DOMContentLoaded', () => {
-        window.scrollTo(0, 0);
+        if (!location.hash) window.scrollTo(0, 0);
         window.setTimeout(enterArchive, 1500);
     });
 
@@ -967,13 +1073,14 @@
         const btn = document.getElementById('menuBtn');
         menu.classList.toggle('active');
         btn.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(btn.classList.contains('open')));
         document.body.classList.toggle('menu-open');
     }
 
     const planData = {
         'Essentials': {
             time: '1 HR<span class="zh-note">1 小時拍攝</span>',
-            style: '+ XXXX<span class="zh-note">可加購妝髮服務</span>',
+            style: '+ NT$1,500<span class="zh-note">可加購妝髮服務</span>',
             retouch: '6 IMAGES<span class="zh-note">6 張精修照片</span>',
             color: '15 IMAGES<span class="zh-note">15 張調色檔，未精修</span>',
             output: 'DIGITAL<span class="zh-note">電子檔案；相框、海報、刻名 USB 可加購</span><span class="zh-note">加購實體輸出附手寫信；收藏包裝另選</span>',
@@ -989,7 +1096,7 @@
         },
         'Cover': {
             time: '2 HR<span class="zh-note">2 小時拍攝</span>',
-            style: '+ XXXX<span class="zh-note">可加購妝髮服務</span>',
+            style: '+ NT$1,500<span class="zh-note">可加購妝髮服務</span>',
             retouch: '10 IMAGES<span class="zh-note">1 張封面精修排版＋9 張精修照</span>',
             color: '20 IMAGES<span class="zh-note">20 張調色檔，未精修</span>',
             output: 'COVER PRINT<span class="zh-note">電子檔案＋雜誌封面實體輸出</span><span class="zh-note">含專屬收藏包裝與手寫信</span><span class="zh-note">刻名 USB 可加購</span>',
@@ -999,7 +1106,7 @@
 
     planData.Story = {
         time: '2 HR<span class="zh-note">2 小時拍攝</span>',
-        style: '+ XXXX<span class="zh-note">可加購妝髮服務</span>',
+        style: '+ NT$1,500<span class="zh-note">可加購妝髮服務</span>',
         retouch: '10 IMAGES<span class="zh-note">1 張海報精修排版＋9 張精修照</span>',
         color: '20 IMAGES<span class="zh-note">20 張調色檔，未精修</span>',
         output: 'POSTER PRINT<span class="zh-note">電子檔案＋海報實體輸出</span><span class="zh-note">含專屬收藏包裝與手寫信</span><span class="zh-note">刻名 USB 可加購</span>',
@@ -1018,18 +1125,88 @@
     function renderPlanSpecs(plan) {
         return planSpecFields.map(([key, label, note]) => `<div class="spec-row${key === 'output' ? ' spec-row-output' : ''}"><span class="spec-key">${label}<span class="zh-note">${note}</span></span><span class="spec-val">${plan[key]}</span></div>`).join('');
     }
-    document.querySelectorAll('[data-plan-specs]').forEach((list) => {
-        list.innerHTML = renderPlanSpecs(planData[list.dataset.planSpecs]);
+    const fees = { Essentials:2500, NightIssue:3600, Cover:5000, Story:6000 };
+    const money = n => 'NT$' + n.toLocaleString('en-US');
+    const stylingFee = 1500;
+    const planSelect = document.getElementById('planSelect');
+    const styling = document.getElementById('styling');
+    const cards = [...document.querySelectorAll('[data-plan-specs]')];
+    const names = {};
+    function describe(key,field) {
+        const tmp = document.createElement('div');
+        tmp.innerHTML = planData[key][field];
+        return [...tmp.querySelectorAll('.zh-note')].map(n=>n.textContent).join('；');
+    }
+    cards.forEach(list => {
+        const key = list.dataset.planSpecs;
+        const card = list.closest('.price-card');
+        names[key] = card.querySelector('.plan-en').textContent;
+        card.querySelector('.price-amount').textContent = money(fees[key]);
+        const detail = document.createElement('details');
+        detail.innerHTML = '<summary>完整規格與加購</summary>';
+        const brief = document.createElement('p');
+        brief.className = 'brief';
+        brief.textContent = ['time','retouch','color'].map(k=>describe(key,k)).join(' · ');
+        list.before(brief,detail);
+        detail.append(list);
+        list.innerHTML = renderPlanSpecs(planData[key]);
+        const ask = document.createElement('button');
+        ask.type = 'button';
+        ask.textContent = '詢問這個方案 →';
+        ask.onclick = () => openBookingWithPlan(key);
+        card.querySelector('.plan-footer').after(ask);
     });
 
-    function updatePlanDetails() {
-        const select = document.getElementById('planSelect');
-        const box = document.getElementById('plan-details-box');
-        if (planData[select.value]) {
-            box.innerHTML = renderPlanSpecs(planData[select.value]);
-            box.style.display = 'block';
-        } else { box.style.display = 'none'; }
+    const compare = document.querySelector('.compare-grid');
+    const selectors = ['Essentials','NightIssue'].map((key,i)=>{
+        const pick = document.createElement('select');
+        pick.setAttribute('aria-label','比較方案 '+(i+1));
+        Object.keys(fees).forEach(k=>pick.add(new Option(names[k],k)));
+        pick.value = key;
+        compare.append(pick);
+        pick.onchange = renderCompare;
+        return pick;
+    });
+    function renderCompare(){
+        compare.querySelectorAll('div').forEach(node=>node.remove());
+        for(const [field,,label] of [['fee','','方案費用'],...planSpecFields]){
+            for(const {value:key} of selectors){
+                const cell = document.createElement('div');
+                const title = document.createElement('small');
+                title.textContent = label;
+                const extra = field==='style' && key!=='NightIssue' ? '+'+money(stylingFee)+' ' : '';
+                cell.append(title,field==='fee'?money(fees[key]):extra+describe(key,field));
+                compare.append(cell);
+            }
+        }
     }
+    renderCompare();
+
+    function updatePlanDetails() {
+        const key = planSelect.value;
+        const reference = document.getElementById('reference');
+        if (reference.dataset.plan !== key) {
+            reference.value = '';
+            reference.parentElement.hidden = true;
+        }
+        styling.disabled = !key || key==='NightIssue';
+        if(styling.disabled) styling.value = '';
+        styling.parentElement.hidden = styling.disabled;
+        document.getElementById('quote').textContent = key ?
+            '預估 '+money(fees[key]+(styling.value ? stylingFee : 0))+
+            (key==='Essentials'?'，已含棚費':'，如使用攝影棚另計棚費')+
+            (key==='NightIssue'?'，妝髮自備':'')+'。其他加購另計。' : '還沒選定方案也可以先聊聊。';
+    }
+    styling.onchange = updatePlanDetails;
+    updatePlanDetails();
+    const mail = document.getElementById('mail');
+    const ig = document.getElementById('ig');
+    function validateContact() {
+        mail.setCustomValidity(mail.value || ig.value.trim() ? '' : '請留下 Email 或 Instagram 帳號');
+    }
+    mail.addEventListener('input',validateContact);
+    ig.addEventListener('input',validateContact);
+    validateContact();
 
     function initializeSelectionOtherFields() {
         document.querySelectorAll('.selection-form select').forEach((select) => {
@@ -1050,17 +1227,16 @@
     }
 
     function toggleBookingSection() {
-        const el = document.getElementById('hiddenBooking'); el.classList.toggle('open');
-        if(el.classList.contains('open')) el.scrollIntoView({ behavior: 'smooth' });
+        const el = document.getElementById('hiddenBooking');
+        el.classList.toggle('open');
+        if (el.classList.contains('open')) el.scrollIntoView();
     }
-
-    function openBookingWithPlan(planValue) {
-        if (!document.getElementById('hiddenBooking').classList.contains('open')) { toggleBookingSection(); }
-        setTimeout(() => { 
-            document.getElementById('planSelect').value = planValue; 
-            updatePlanDetails(); 
-            document.getElementById('hiddenBooking').scrollIntoView({ behavior: 'smooth' });
-        }, 500);
+    function openBookingWithPlan(key) {
+        planSelect.value = key;
+        updatePlanDetails();
+        const el = document.getElementById('hiddenBooking');
+        el.classList.add('open');
+        el.scrollIntoView();
     }
 
     const bookingBtn = document.querySelector('.ritual-btn');
@@ -1128,20 +1304,17 @@
       if (!trailer) return;
 
       const essentialSources = essentialImages.map((fileName) => getEssentialPreviewPath(fileName));
-      const coverSources = magazinesData
-        .map((mag) => {
-          if (!Array.isArray(mag.pages)) return null;
-          const firstPage = mag.pages.find((page) => {
-            if (typeof page === 'string') return /\.(png|jpe?g|webp|gif)$/i.test(page);
-            return page && page.type === 'image';
-          });
-          if (!firstPage) return null;
-          const fileName = typeof firstPage === 'string' ? firstPage : firstPage.file;
-          return fileName ? getPreviewPath(`${mag.path}${fileName}`) : null;
-        })
-        .filter(Boolean);
-      const shuffle = (items) => [...items].sort(() => Math.random() - 0.5);
-      const sources = (coverSources.length ? shuffle(coverSources) : shuffle(essentialSources)).slice(0, 14);
+      const nights = nightIssueImages.map(getNightIssuePreviewPath);
+      const mobile = matchMedia('(max-width:700px)').matches;
+      const sources = (mobile ? [essentialSources[4],nights[2],essentialSources[6]] :
+        [essentialSources[19],essentialSources[20],essentialSources[18]]).filter(Boolean);
+      if (!sources.length) sources.push(...essentialSources,...nights);
+      const picks = [essentialSources[2],essentialSources[14],nights[0]];
+      document.querySelectorAll('.exhibit img').forEach((img,i)=>{
+          const src = picks[i] || sources[0];
+          if (src) img.src = src; else img.hidden = true;
+      });
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches || sources.length < 2) return;
 
       if (!sources.length) {
         sources.push('images/works/cover/1.png');
@@ -1163,7 +1336,7 @@
         slides[nextIndex].classList.add('active');
         slides[activeIndex].classList.remove('active');
         activeIndex = nextIndex;
-      }, 5200);
+      }, 8200);
     }
 
     function renderEssentialImageButton(fileName, index, className = 'essential-frame') {
@@ -1195,19 +1368,9 @@
       let startScrollLeft = 0;
       let pointerId = null;
 
-      rail.addEventListener('wheel', (event) => {
-        if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
-        const maxScroll = rail.scrollWidth - rail.clientWidth;
-        if (maxScroll <= 0) return;
-        const nextScrollLeft = rail.scrollLeft + event.deltaY;
-        const isInsideRail = nextScrollLeft > 0 && nextScrollLeft < maxScroll;
-        const isAtEdge = rail.scrollLeft <= 0 || rail.scrollLeft >= maxScroll;
-        if (!isInsideRail && isAtEdge) return;
-        event.preventDefault();
-        rail.scrollBy({ left: event.deltaY, behavior: 'auto' });
-      }, { passive: false });
 
       rail.addEventListener('pointerdown', (event) => {
+        if (event.pointerType === 'touch') return;
         if (event.button !== undefined && event.button !== 0) return;
         isPointerDown = true;
         hasDragged = false;
@@ -1690,7 +1853,27 @@
     if(!sessionStorage.getItem('session_counted')) { count = parseInt(count) + Math.floor(Math.random() * 3) + 1; localStorage.setItem('eden_visitor_count', count); sessionStorage.setItem('session_counted', 'true'); }
     document.getElementById('visitorCount').innerText = "NO. " + parseInt(count).toLocaleString('en-US', {minimumIntegerDigits: 6});
 
-    function openLightbox(el) { if (!el) return; document.getElementById("lightbox").classList.add('active'); document.getElementById("lightbox-img").src = el.dataset.fullSrc || el.src; document.body.classList.add('lightbox-open'); }
+    function openLightbox(el) {
+        if (!el) return;
+        const source = el.dataset.fullSrc || el.src;
+        const key = el.closest('#gallery-night') ? 'NightIssue' : 'Essentials';
+        document.getElementById('lightbox').classList.add('active');
+        document.getElementById('lightbox-img').src = source;
+        document.body.classList.add('lightbox-open');
+        const inspire = document.getElementById('inspire');
+        inspire.onclick = event => {
+            event.stopPropagation();
+            closeLightbox();
+            closeEssentialsArchive();
+            const ref = document.getElementById('reference');
+            ref.dataset.plan = key;
+            const files = key === 'NightIssue' ? nightIssueImages : essentialImages;
+            const number = files.indexOf(decodeURIComponent(source.split('/').pop())) + 1;
+            ref.value = names[key] + (number ? ' / ' + String(number).padStart(2,'0') : '');
+            ref.parentElement.hidden = false;
+            openBookingWithPlan(key);
+        };
+    }
     function closeLightbox() { document.getElementById("lightbox").classList.remove('active'); document.body.classList.remove('lightbox-open'); }
     function toggleAudio() {
         const a = document.getElementById('bgMusic'), w = document.querySelector('#soundWave'), b = document.getElementById('topAudioBtn');
