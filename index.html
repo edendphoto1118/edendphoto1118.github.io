@@ -728,6 +728,15 @@
     .night-feature img { max-height:70svh; object-fit:contain; width:100%; }
     .menu-trigger { background:none; border:0; }
     .menu-trigger::before { content:''; position:absolute; inset:-12px -6px; }
+    @media(max-height:620px) {
+      .menu-overlay { justify-content:flex-start; overflow-y:auto; padding:76px 0 24px; }
+      .menu-items { gap:10px; }
+      .menu-items .menu-link { font-size:21px; line-height:1.25; }
+      .menu-items .menu-link .zh-note { margin-top:1px; font-size:13px; }
+      .hero .hero-content { position:absolute; inset:auto 0 9%; padding:0; }
+      .hero h1 { font-size:30px; }
+      .hero .scroll-indicator { display:none; }
+    }
     .lightbox-content { max-height:78svh; }
     #inspire { position:absolute; bottom:3svh; color:#f4e6cb; background:none; border:0; border-bottom:1px solid; font-size:16px; padding:12px; cursor:pointer; }
     #pricing .pricing-grid { align-items:start; gap:18px; }
