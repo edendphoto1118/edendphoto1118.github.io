@@ -94,10 +94,11 @@
     .hero-slide.active { opacity: 0.48; transform: scale(1); }
     .hero-content { z-index: 2; opacity: 0; transform: translateY(30px); width: 100%; padding: 0 20px; transition: opacity 2s ease, transform 2s ease; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-grow: 1; }
     body.site-active .hero-content { opacity: 1; transform: translateY(0); }
-    .hero h1 { font-family: 'Cinzel', serif; font-size: 4.5vw; line-height: 1; font-weight: 400; letter-spacing: 0.4em; margin: 0; background: linear-gradient(135deg, #d8d8d8 0%, #ffffff 50%, #9e9e9e 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #fff; text-shadow: 0 20px 60px rgba(0,0,0,0.9); white-space: nowrap; display: flex; align-items: center; justify-content: center; }
+    .hero h1 { font: 400 52px/1.2 'Bodoni MT', Didot, 'Times New Roman', serif; margin:0; padding:0 .14em; color:#fffaf3; display:flex; align-items:center; gap:.48em; white-space:nowrap; }
+    .hero .title-word { margin:0; }
     .title-word { display: inline-block; margin-right: -0.4em; }
     
-    .hero .vertical-separator { height: 1.5em; width: 1px; margin: 0 3.5vw; }
+    .hero .vertical-separator { height:.72em; flex:0 0 1px; background:currentColor; opacity:.62; box-shadow:none; }
     .hero p { margin-top: 40px; font-family: 'Montserrat', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-size: 0.86rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.62); }
     .hero p .zh-note { font-size: 0.68rem; letter-spacing: 0.04em; }
     .scroll-indicator { position: relative; width: 2px; height: 70px; overflow: hidden; opacity: 0; animation: fadeIn 2s 2s forwards; z-index: 5; margin-bottom: 30px; }
@@ -641,7 +642,6 @@
        V39.0 MOBILE OPTIMIZATION (THE FIX)
        ========================================= */
     @media (max-width: 768px) { 
-        .hero h1 { font-size: 12vw; letter-spacing: 0.2em; } 
         .title-word { margin-right: -0.2em; } 
         .section-title { font-size: 2rem; }
         .top-bar { padding: 20px 5vw; }
@@ -708,18 +708,42 @@
     .top-bar { padding: 12px 4%; background:linear-gradient(#090909ed,#090909a1); mix-blend-mode:normal; transition:opacity .4s; }
     .nav-controls { gap:18px; }
     .nav-controls a,.exhibit a,#pricing button,.cast-back { color:#f0eae0; font: 500 15px/1.5 'Montserrat',sans-serif; text-decoration:none; background:none; border:0; border-bottom:1px solid #b69e70; padding:10px 0; display:inline-block; cursor:pointer; }
-    .hero-trailer::before { background:linear-gradient(transparent 36%,#060606bd); }
+    .hero-trailer::before { background:linear-gradient(transparent 40%,rgba(6,6,6,.58) 70%,rgba(6,6,6,.78)); }
     .hero-trailer::after { display:none; }
     .hero-slide { inset:0; width:100%; height:100%; object-position:50% 30%; filter:none; }
     .hero-slide.active { opacity:.88; }
     .hero-content { justify-content:flex-end; padding-bottom:14svh; }
-    .hero h1 { font-size:56px; letter-spacing:0; }
     .exhibit { max-width:1180px; margin:auto; padding:90px 5%; color:#eee9df; }
     .exhibit h2,#pricing .section-title { font:400 38px/1.3 Cinzel,serif; letter-spacing:0; }
     .exhibit p,.visit-note { color:#c4bfb7; font-size:16px; line-height:1.9; margin:12px 0 24px; }
-    .diptych { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:6%; margin:40px 0 90px; }
-    .diptych img { width:100%; display:block; height:auto; }
-    .diptych img+img { margin-top:60px; }
+    .folio { margin:0 calc(50% - 50vw) 96px; }
+    .folio-head,.folio-foot { width:min(90%,1050px); margin:auto; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .folio-head h2 { font:400 48px/1.2 Didot,'Times New Roman',serif; }
+    .folio-head small { font-size:14px; color:#cbbda9; }
+    .folio-track { --page:min(68vw,37svh,410px); display:flex; gap:clamp(12px,2vw,34px); padding:0 calc((100% - var(--page))/2); overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scrollbar-width:none; margin:25px 0 14px; }
+    .folio-track::-webkit-scrollbar { display:none; }
+    @media(max-height:500px) {
+      .folio-head h2 { font-size:24px; }
+      .folio-track { --page:29svh; margin:8px 0; }
+    }
+    .folio-track button { flex:0 0 var(--page); width:var(--page); height:calc(var(--page) * 1.76); scroll-snap-align:center; padding:0; background:none; border:none; cursor:pointer; opacity:.56; transform:scale(.91); transition:opacity .5s,transform .65s cubic-bezier(.2,.7,.2,1); }
+    .folio-track button[aria-current=true] { opacity:1; transform:none; cursor:zoom-in; }
+    .folio-track img { width:100%; height:100%; display:block; object-fit:contain; }
+    .folio-track button:focus-visible { outline:1px solid #e3d3b4; outline-offset:-2px; }
+    .folio-foot { font:400 14px/1.5 Montserrat,sans-serif; color:#e6dac5; }
+    .folio-line { flex:1; height:1px; background:#393633; }
+    .folio-line i { display:block; height:100%; background:#efdebf; transform-origin:left; transition:transform .45s; }
+    .folio-foot button { border:1px solid #605b55; color:inherit; background:none; border-radius:50%; width:44px; height:44px; cursor:pointer; font:22px Georgia; transition:background .25s,color .25s; }
+    .folio-foot button:disabled { opacity:.35; cursor:default; }
+    .folio-foot button:hover:not(:disabled) { background:#efe6d7; color:#111; }
+    @media(hover:hover) { .folio-track button:hover {opacity:1} }
+    @media(prefers-reduced-motion:no-preference) {
+      .folio.arrive .folio-head,.folio.arrive .folio-track,.night-feature.arrive { animation:arrive .8s ease-out both; }
+      .folio.arrive .folio-track { animation-delay:.1s; }
+      @keyframes arrive { from { opacity:.25; translate:0 16px; } to { opacity:1; translate:0 0; } }
+    }
+    @media(prefers-reduced-motion:reduce) { .folio * {transition:none!important} }
+    .loader-content-wrap .loader-text { margin:0; letter-spacing:0; font:400 30px/1.3 'Times New Roman',serif; }
     .night-feature { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:6%; }
     .night-feature a { margin-right:20px; }
     #pricing { padding:40px 5%; }
@@ -761,7 +785,6 @@
     .essentials-rail { overflow-y:hidden; }
     @media (pointer:fine) { .essentials-rail { scroll-snap-type:none; scroll-behavior:auto; } }
     .exhibit img { max-height:75svh; object-fit:contain; }
-    .hero-content p,.hero h1 { text-shadow:0 1px 10px #111; }
     .tech-ticker-wrap { position:relative; }
     .filter-btn,.filter-btn .zh-note, .section-subtitle,.zh-note { letter-spacing:0; }
     .gallery-sub-section { scroll-margin-top:16px; }
@@ -773,8 +796,10 @@
       .hero h1 { font-size:32px; }
       .exhibit { padding:54px 6%; }
       .exhibit h2,#pricing .section-title { font-size:26px; }
-      .diptych { margin:22px 0 48px; gap:4%; }
-      .diptych img+img { margin-top:32px; }
+      .folio { margin-bottom:64px; }
+      .folio-head h2 { font-size:30px; }
+      .folio-head,.folio-foot { gap:8px; }
+      .folio-foot { font-size:12px; }
       .night-feature { display:block; }
       .night-feature img { margin-bottom:24px; }
       #pricing .card-content { padding:20px; }
@@ -790,7 +815,7 @@
     .hero-slide { filter:saturate(.88); }
     .hero-content { transition-duration:1s; }
     @media(max-width:700px) { .night-feature img { max-height:53svh; margin:0 auto 22px; } }
-    .hero-content p { margin:18px 0 0; font-size:15px; color:#eee9df; letter-spacing:0; }
+    .hero-content p { margin:12px 0 0; font:400 15px/1.7 'Songti TC','PMingLiU','Noto Serif TC',serif; color:#fffaf3; }
     #pricing .plan-id { color:#c8af79; letter-spacing:0; font-size:15px; }
     #pricing .zh-note, #archetype .zh-note { letter-spacing:0; color:#bbb6ae; font-size:14px; }
     #archetype { display:none; scroll-margin-top:64px; padding-block:48px; }
@@ -855,9 +880,15 @@
   </section>
 
   <section class="exhibit">
-    <h2>Selected Works</h2>
-    <p>在光裡，留下最像你的樣子。</p>
-    <div class="diptych"><img alt="自然光人像選輯" width="800" height="1000"><img alt="人像攝影選輯" width="800" height="1000"></div>
+    <div class="folio" role="region" aria-label="精選作品">
+      <div class="folio-head"><h2>Selected Works</h2><small>精選作品</small></div>
+      <div class="folio-track"></div>
+      <div class="folio-foot">
+        <span aria-live="polite"></span><div class="folio-line"><i></i></div>
+        <button type="button" aria-label="上一張精選">←</button>
+        <button type="button" aria-label="下一張精選">→</button>
+      </div>
+    </div>
     <div class="night-feature">
       <img alt="夜行系列・城市夜拍" width="800" height="1000">
       <div><h2>Night Issue</h2><p>入夜後，讓街燈為你打光。</p><a href="#gallery-night">探索夜行作品</a><a href="#night-plan">夜拍方案與報價</a></div>
@@ -1308,6 +1339,76 @@
       return getPreviewPath(getNightIssueImagePath(fileName));
     }
 
+    function buildFolio() {
+      const root = document.querySelector('.folio');
+      const track = root.querySelector('.folio-track');
+      const [prev,next] = root.querySelectorAll('.folio-foot button');
+      const counter = root.querySelector('.folio-foot span');
+      const line = root.querySelector('.folio-line i');
+      const stills = essentialImages.map(file => ({
+        plan:'Essentials', preview:getEssentialPreviewPath(file), full:getEssentialImagePath(file)
+      }));
+      const night = nightIssueImages.map(file => ({
+        plan:'NightIssue', preview:getNightIssuePreviewPath(file), full:getNightIssueImagePath(file)
+      }));
+      const sequence = [stills[12],stills[1],stills[8],stills[2],stills[4],night[1],night[3],night[7]];
+      const works = [...new Set([...sequence,...stills,...night].filter(Boolean))].slice(0,8);
+      if (!works.length) { root.hidden=true; return; }
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+      let active = -1;
+      const frames = works.map(({plan,preview,full},i)=>{
+        const button = document.createElement('button');
+        button.type = 'button';
+        const img = new Image();
+        img.alt = (plan==='NightIssue' ? '夜行' : '人像')+'精選 '+(i+1);
+        img.dataset.fullSrc = full;
+        img.dataset.plan = plan;
+        img.loading = 'lazy';
+        img.onerror = () => { img.onerror=null; img.src=full; };
+        img.src = preview;
+        button.append(img);
+        button.onclick = () => i===active ? openLightbox(img) : go(i);
+        button.onfocus = () => { if(button.matches(':focus-visible')) go(i); };
+        track.append(button);
+        return button;
+      });
+      function step() {
+        return frames.length>1 ? frames[1].offsetLeft-frames[0].offsetLeft : 1;
+      }
+      function go(i,instant=false) {
+        track.scrollTo({left:i*step(),behavior:instant||reduced.matches?'instant':'smooth'});
+      }
+      function sync() {
+        const i = Math.max(0,Math.min(frames.length-1,Math.round(track.scrollLeft/step())));
+        if (i===active) return;
+        active=i;
+        frames.forEach((frame,j)=>frame.setAttribute('aria-current',String(i===j)));
+        counter.textContent = String(i+1).padStart(2,'0')+' / '+String(frames.length).padStart(2,'0')+'　'+names[works[i].plan];
+        line.style.transform = 'scaleX('+((i+1)/frames.length)+')';
+        prev.disabled = i===0;
+        next.disabled = i===frames.length-1;
+      }
+      prev.onclick = ()=>go(active-1);
+      next.onclick = ()=>go(active+1);
+      track.addEventListener('scroll',sync,{passive:true});
+      track.addEventListener('keydown',event=>{
+        if(!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+        event.preventDefault();
+        const i=active+(event.key==='ArrowRight'?1:-1);
+        frames[i]?.focus({preventScroll:true});
+      });
+      go(Math.min(3,frames.length-1),true);
+      sync();
+      const reveal = new IntersectionObserver(entries=>{
+        for(const item of entries) if(item.isIntersecting) {
+          item.target.classList.add('arrive');
+          reveal.unobserve(item.target);
+        }
+      });
+      reveal.observe(root);
+      reveal.observe(document.querySelector('.night-feature'));
+    }
+
     function initializeHeroTrailer() {
       const trailer = document.getElementById('heroTrailer');
       if (!trailer) return;
@@ -1318,12 +1419,10 @@
       const sources = (mobile ? [essentialSources[4],nights[2],essentialSources[6]] :
         [essentialSources[19],essentialSources[20],essentialSources[18]]).filter(Boolean);
       if (!sources.length) sources.push(...essentialSources,...nights);
-      const picks = [essentialSources[2],essentialSources[14],nights[0]];
-      document.querySelectorAll('.exhibit img').forEach((img,i)=>{
-          const src = picks[i] || sources[0];
-          if (src) img.src = src; else img.hidden = true;
-      });
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches || sources.length < 2) return;
+      const night = document.querySelector('.night-feature');
+      if (nights.length) night.querySelector('img').src = nights[0];
+      else night.hidden = true;
+      buildFolio();
 
       if (!sources.length) {
         sources.push('images/works/cover/1.png');
@@ -1335,6 +1434,7 @@
       `;
 
       const slides = [...trailer.querySelectorAll('.hero-slide')];
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches || sources.length < 2) return;
       let sourceIndex = 1;
       let activeIndex = 0;
 
@@ -1526,6 +1626,10 @@
     }
 
     document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && document.getElementById('lightbox').classList.contains('active')) {
+        closeLightbox();
+        return;
+      }
       if (event.key === 'Escape' && essentialsArchive && essentialsArchive.classList.contains('open')) {
         closeEssentialsArchive();
       }
@@ -1865,7 +1969,7 @@
     function openLightbox(el) {
         if (!el) return;
         const source = el.dataset.fullSrc || el.src;
-        const key = el.closest('#gallery-night') ? 'NightIssue' : 'Essentials';
+        const key = el.dataset.plan || (el.closest('#gallery-night') ? 'NightIssue' : 'Essentials');
         document.getElementById('lightbox').classList.add('active');
         document.getElementById('lightbox-img').src = source;
         document.body.classList.add('lightbox-open');
