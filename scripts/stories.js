@@ -75,6 +75,7 @@
             button.className = 'story-page';
             button.setAttribute('aria-label', `放大 ${story.title} 第 ${pageIndex + 1} 頁`);
             const img = image(story, file, `${story.title} / ${file}`);
+            img.dataset.plan = 'Story';
             button.append(img);
             button.addEventListener('click', () => openLightbox(img));
             pages.append(button);
@@ -89,8 +90,17 @@
         count.textContent = `${story.pages.length} 頁  −`;
         active = close;
       };
-      item.addEventListener('pointerenter', (event) => { if (event.pointerType === 'mouse') open(); });
+      let previewTimer;
+      item.addEventListener('pointerenter', (event) => {
+        if (event.pointerType !== 'mouse') return;
+        const start = window.scrollY;
+        previewTimer = setTimeout(() => {
+          if (window.scrollY === start && item.matches(':hover')) open();
+        }, 320);
+      });
+      item.addEventListener('pointerleave', () => clearTimeout(previewTimer));
       cover.addEventListener('click', () => {
+        clearTimeout(previewTimer);
         open();
         requestAnimationFrame(() => panel.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }));
       });

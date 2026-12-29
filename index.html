@@ -1982,7 +1982,7 @@
             ref.dataset.plan = key;
             const files = key === 'NightIssue' ? nightIssueImages : essentialImages;
             const number = files.indexOf(decodeURIComponent(source.split('/').pop())) + 1;
-            ref.value = names[key] + (number ? ' / ' + String(number).padStart(2,'0') : '');
+            ref.value = key === 'Story' ? el.alt : names[key] + (number ? ' / ' + String(number).padStart(2,'0') : '');
             ref.parentElement.hidden = false;
             openBookingWithPlan(key);
         };
